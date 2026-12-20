@@ -1,0 +1,6 @@
+# This project runs on the Python standard library only.
+# Nothing to install: python3 chatbot.py works as it is.
+#
+# Online mode talks to the Gemini REST API with urllib, so it needs no SDK.
+# If you would rather use Google's official SDK, uncomment the line below:
+# google-genai
